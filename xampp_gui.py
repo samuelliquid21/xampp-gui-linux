@@ -72,7 +72,7 @@ def pids_of(pattern):
         return []
     try:
         out = subprocess.run(
-            ["pgrep", "-f", pattern], capture_output=True, text=True, timeout=2
+            ["pgrep", "-o", "-f", pattern], capture_output=True, text=True, timeout=2
         ).stdout
     except (OSError, subprocess.SubprocessError):
         return []
