@@ -2,6 +2,7 @@
 
 A small control panel for XAMPP on Linux, written with Python and Tkinter.
 Unofficial project, not affiliated with Apache Friends.
+This project made by me cuz decided to make linuxers felt better with GUI
 
 ![screenshot](screenshot.png)
 
